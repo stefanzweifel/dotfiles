@@ -70,3 +70,5 @@
 
 [log]
     date = iso
+[branch]
+	autoSetupMerge = simple
