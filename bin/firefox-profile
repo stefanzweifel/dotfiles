@@ -1,0 +1,24 @@
+#!/bin/bash
+# Bring a Firefox profile to the front, or launch it if it isn't running.
+# Usage: firefox-profile <folder>   (folder name under ~/Library/Application Support/Firefox/Profiles)
+#
+# Takes the folder name and not the profile name, because looking up the name
+# means reading Firefox's files, and macOS doesn't let Raycast read them.
+# Find a profile's folder in Firefox under about:profiles.
+
+set -euo pipefail
+
+folder="${1:?Usage: firefox-profile <profile folder>}"
+firefox_bin="/Applications/Firefox.app/Contents/MacOS/firefox"
+profile_path="$HOME/Library/Application Support/Firefox/Profiles/$folder"
+
+# Each running profile is its own process, started with `--profile <path>`.
+pid=$(pgrep -f -- "$firefox_bin.* --profile $profile_path( |\$)" | head -n 1 || true)
+
+if [[ -n "$pid" ]]; then
+  osascript -l JavaScript -e "ObjC.import('AppKit');
+    \$.NSRunningApplication.runningApplicationWithProcessIdentifier($pid)
+      .activateWithOptions(\$.NSApplicationActivateAllWindows);" > /dev/null
+else
+  open -na Firefox --args --profile "$profile_path"
+fi
