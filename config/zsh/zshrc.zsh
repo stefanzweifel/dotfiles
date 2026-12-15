@@ -69,3 +69,5 @@ export HERD_PHP_85_INI_SCAN_DIR="/Users/stefanzweifel/Library/Application Suppor
 
 # Herd injected PHP 8.6 configuration.
 export HERD_PHP_86_INI_SCAN_DIR="/Users/stefanzweifel/Library/Application Support/Herd/config/php/86"
+
+. "$HOME/.config/laravel-cli/env.sh"
