@@ -1,0 +1,4 @@
+# Only settings that differ from the defaults. gh fills in the rest.
+version: 1
+aliases:
+    co: pr checkout

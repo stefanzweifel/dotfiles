@@ -21,6 +21,8 @@
     ~/.gitignore: config/git/gitignore
     ~/.zshrc: config/zsh/zshrc.zsh
     ~/.config/starship.toml: config/starship/starship.toml
+    ~/.config/atuin/config.toml: config/atuin/config.toml
+    ~/.config/gh/config.yml: config/gh/config.yml
     ~/.config/zed/settings.json: config/zed/settings.json
     ~/.config/karabiner/karabiner.json: config/karabiner/karabiner.json
     ~/.composer/composer.json: config/composer/global-composer.json
