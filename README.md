@@ -63,6 +63,30 @@ Idempotent — running twice in a row adds nothing the second time. The script t
 
 Applies a curated set of macOS system defaults: faster key-repeat, Finder tweaks, save/print panel expansion, Dock and Mission Control timings, automatic software-update checks, etc. Prompts for confirmation before writing anything. Some changes only take effect after logout/restart.
 
+## Apps without a Homebrew cask
+
+`config/homebrew/Brewfile` covers everything available as a formula, cask or Mac App Store app. These have to be installed by hand on a new Mac:
+
+| App | Source |
+| --- | --- |
+| Elyx | Direct download from the developer |
+| Paraframe | Direct download from the developer |
+| Sleeve | [replay.software/sleeve](https://replay.software/sleeve) |
+| Microsoft Word, Excel, PowerPoint, Teams | Microsoft 365 installer |
+| Little Snitch | [obdev.at](https://www.obdev.at/products/littlesnitch/) |
+| Karabiner-Elements | [karabiner-elements.pqrs.org](https://karabiner-elements.pqrs.org) |
+| PhpStorm | JetBrains Toolbox (`cask 'jetbrains-toolbox'`) |
+
+### Adopting apps that were installed by hand
+
+`brew bundle` fails for a cask whose app already exists in `/Applications` but wasn't installed by Homebrew. Let Homebrew take over the existing install:
+
+```bash
+brew install --cask --adopt <cask>
+```
+
+Casks that use a `.pkg` installer can't be adopted, which is why Microsoft Office, Little Snitch and Karabiner-Elements are installed by hand.
+
 ## direnv
 
 Any machine set up with these dotfiles has [direnv](https://direnv.net) installed (via the Brewfile) and hooked into zsh (`config/zsh/zshrc.zsh`). This means per-directory environment loading works out of the box: `cd` into a project with an `.envrc` and its variables are loaded; `cd` out and they're unloaded.

@@ -1,4 +1,5 @@
 brew 'actionlint'
+brew 'age'
 brew 'ansible'
 brew 'atuin'
 brew 'awscli'
@@ -10,7 +11,6 @@ brew 'composer'
 brew 'direnv'
 brew 'dnscontrol'
 brew 'doctl'
-brew 'ejoffe/tap/spr'
 brew 'eza'
 brew 'fastfetch'
 brew 'fd'
@@ -28,10 +28,10 @@ brew 'htop'
 brew 'lazygit'
 brew 'libavif'
 brew 'mas'
-brew 'michel-kraemer/zsh-patina/zsh-patina'
 brew 'ncdu'
 brew 'node'
 brew 'ollama'
+brew 'openssh'
 brew 'opentofu'
 brew 'pandoc'
 brew 'peonping/tap/peon-ping'
@@ -43,14 +43,17 @@ brew 'pnpm'
 brew 'prettyping'
 brew 'ranger'
 brew 'redis'
+brew 'ripgrep'
 brew 'rsync'
 brew 'rustup'
 brew 'sbcl'
+brew 'ejoffe/tap/spr'
 brew 'starship'
 brew 'switchaudio-osx'
 brew 'tree'
 brew 'wget'
 brew 'whisper.cpp'
+brew 'ykman'
 brew 'yq'
 brew 'yt-dlp'
 brew 'zizmor'
@@ -58,47 +61,69 @@ brew 'zoxide'
 brew 'zsh'
 brew 'zsh-autosuggestions'
 brew 'zsh-completions'
+brew 'michel-kraemer/zsh-patina/zsh-patina'
+
+cask '1password'
 cask '1password-cli'
 cask 'aerospace'
 cask 'affinity'
+cask 'alfred'
 cask 'bruno'
+cask 'claude'
 cask 'claude-code'
 cask 'codex'
 cask 'dropshare'
+cask 'eagle'
 cask 'fastmail'
 cask 'figma'
+cask 'firefox'
+cask 'forel'
+cask 'github'
+cask 'google-chrome'
+cask 'handy'
+cask 'helium-browser'
+cask 'herd'
+cask 'iina'
+cask 'itsycal'
+cask 'jetbrains-toolbox'
+cask 'keycastr'
+cask 'linear-linear'
+cask 'mitmproxy'
+cask 'ngrok'
+cask 'obsidian'
+cask 'openscreen'
+cask 'orbstack'
+cask 'plexamp'
+cask 'raycast'
+cask 'rectangle'
+cask 'rex-app'
+cask 'secretive'
+cask 'slack'
+cask 'spotify'
+cask 'sublime-text'
+cask 'tableplus'
+cask 'tailscale-app'
+cask 'telegram'
+cask 'transmit'
+cask 'utm'
+cask 'vlc'
+cask 'zed'
+cask 'zen'
+
 cask 'font-fira-code'
 cask 'font-iosevka'
 cask 'font-jetbrains-mono'
 cask 'font-monaspace'
-cask 'iina'
-cask 'keycastr'
-cask 'mitmproxy'
-cask 'ngrok'
-cask 'orbstack'
-cask 'secretive'
-cask 'telegram'
-cask 'utm'
-cask 'zen'
 
-# cask '1password'
-# cask 'alfred'
-# cask 'dropshare'
-# cask 'figma'
-# cask 'firefox'
-# cask 'iina'
-# cask 'little-snitch'
-# cask 'spotify'
-# cask 'sublime-text'
-# cask 'transmit'
-
-# Install Mac App Store apps
+# Mac App Store apps
 mas '1Password for Safari', id: 1569813296
 mas 'Amphetamine', id: 937984704
 mas 'Deliveries', id: 290986013
 mas 'Developer', id: 640199958
 mas 'Eagle for Safari', id: 1526651672
+mas 'Endel', id: 1346247457
 mas 'Foodnoms', id: 1479461686
+mas 'iA Writer', id: 775737590
 mas 'Ivory', id: 6444602274
 mas 'Keynote', id: 361285480
 mas 'Klack', id: 6446206067
@@ -107,11 +132,9 @@ mas 'Numbers', id: 361304891
 mas 'N₁₀', id: 6446053304
 mas 'Obsidian Web Clipper', id: 6720708363
 mas 'Pages', id: 361309726
-mas 'Reeder 2', id: 1529448980
 mas 'Reeder', id: 6475002485
+mas 'Reeder Classic', id: 1529448980
 mas 'Tag Editor 2', id: 984278082
 mas 'Things', id: 904280696
 mas 'WhatsApp', id: 310633997
 mas 'Xcode', id: 497799835
-mas 'iA Writer', id: 775737590
-mas 'Endel', id: 1346247457
