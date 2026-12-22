@@ -43,8 +43,9 @@ Brings everything on the machine up to date:
 4. Re-run the private repo's `bin/install` if it exists.
 5. `brew update`, `brew upgrade`, re-apply the Brewfile, `brew cleanup`.
 6. Run `bin/brewfile-sync` so the Brewfile stays honest about what's installed.
-7. `npm update -g`.
-8. `composer global update`.
+7. Run the private repo's `bin/sync` if it exists. It exports Firefox bookmarks and TablePlus connections into `~/.dotfiles-private` and commits them there (without pushing).
+8. `npm update -g`.
+9. `composer global update`.
 
 ### `bin/brewfile-sync`
 

@@ -52,6 +52,12 @@ success "Homebrew packages updated"
 step "Syncing Brewfile with installed packages"
 "${BASEDIR}/bin/brewfile-sync"
 
+# Export Firefox bookmarks and TablePlus connections into the private repo
+if [ -x "${PRIVATE_DIR}/bin/sync" ]; then
+    step "Syncing app exports (private)"
+    "${PRIVATE_DIR}/bin/sync" || warn "Private sync failed — continuing"
+fi
+
 # Update global npm packages
 step "Updating global npm packages"
 npm update -g
